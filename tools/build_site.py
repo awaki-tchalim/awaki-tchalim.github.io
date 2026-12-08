@@ -257,7 +257,7 @@ PAGE = f'''<!DOCTYPE html>
 <section class="facts wrap" aria-label="Key figures">
   <dl>
     <div><dt>2014</dt><dd>{t("first software shipped to production", "premier logiciel mis en production")}</dd></div>
-    <div><dt>30+</dt><dd>{t("web platforms and SaaS systems delivered", "plateformes web et systèmes SaaS livrés")}</dd></div>
+    <div><dt>50+</dt><dd>{t("platforms, SaaS systems and websites delivered", "plateformes, systèmes SaaS et sites web livrés")}</dd></div>
     <div><dt>7</dt><dd>{t("developers on the largest team I have led", "développeurs dans la plus grande équipe que j'ai dirigée")}</dd></div>
     <div><dt>4</dt><dd>{t("client countries: Canada, France, Mauritius, Togo", "pays clients : Canada, France, Maurice, Togo")}</dd></div>
   </dl>
