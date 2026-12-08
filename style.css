@@ -131,6 +131,11 @@ h3 { font: 700 1.22rem/1.25 var(--display); letter-spacing: -0.01em; }
 .field label { font: 400 13px/1.4 var(--mono); color: var(--night-2); }
 .field input, .field textarea { font: 400 16.5px/1.5 var(--body); color: var(--paper); background: transparent; border: 0; border-bottom: 1px solid #55606f; padding: 8px 0 10px; border-radius: 0; width: 100%; resize: vertical; }
 .field input:focus, .field textarea:focus { outline: none; border-bottom-color: var(--paper); box-shadow: 0 1px 0 var(--paper); }
+/* Champs pré-remplis par le navigateur : on garde le fond sombre au lieu du bleu pâle par défaut. */
+.field input:-webkit-autofill, .field input:-webkit-autofill:hover, .field input:-webkit-autofill:focus, .field textarea:-webkit-autofill {
+  -webkit-text-fill-color: var(--paper); caret-color: var(--paper);
+  -webkit-box-shadow: 0 0 0 1000px var(--night) inset; box-shadow: 0 0 0 1000px var(--night) inset;
+}
 .btn-light { justify-self: start; border-color: var(--paper); color: var(--night); background: var(--paper); }
 .btn-light:hover { background: var(--accent); border-color: var(--accent); color: var(--accent-ink); }
 .btn-light:disabled { opacity: .6; cursor: default; }
