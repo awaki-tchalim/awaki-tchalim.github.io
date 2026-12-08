@@ -11,7 +11,7 @@ Spécialisé en **PHP (Laravel)** et **JavaScript (Vue.js)**, avec une attention
 ## Parcours
 
 - Direction d'équipes Agile (jusqu'à 7 développeurs)
-- Conception de **30+ plateformes** dans la fintech, l'e-santé, les services municipaux et les marketplaces digitales
+- Plus de **50 plateformes, systèmes SaaS et sites web** livrés dans la fintech, l'e-santé, les services municipaux et les marketplaces digitales
 - Collaboration à distance avec des entreprises canadiennes et européennes
 
 ## Stack technique

@@ -1,1107 +1,284 @@
 <!DOCTYPE html>
 <html lang="en" data-lang="en">
-
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Awaki Tchalim — Senior Full-Stack Software Engineer</title>
-  <meta name="description"
-    content="Senior Full-Stack Software Engineer with 10+ years of experience. Expert in Laravel, Vue.js, Docker, REST APIs. Available for remote international opportunities." />
-  <meta name="keywords"
-    content="Awaki Tchalim, Full-Stack Developer, Laravel, Vue.js, PHP, Docker, SaaS, Togo, Remote Developer" />
-  <!-- Open Graph -->
-  <meta property="og:type" content="website" />
-  <meta property="og:title" content="Awaki Tchalim — Senior Full-Stack Engineer" />
-  <meta property="og:description" content="10+ years building scalable SaaS platforms & enterprise web apps." />
-  <meta property="og:url" content="https://awaki.tchalim.dev" />
-  <meta property="og:image" content="https://awaki.tchalim.dev/assets/awaki-tchalim.jpg" />
-  <meta property="og:image:width" content="600" />
-  <meta property="og:image:height" content="600" />
-  <meta property="og:locale" content="en_US" />
-  <meta property="og:locale:alternate" content="fr_FR" />
-  <meta property="og:site_name" content="Awaki Tchalim — Portfolio" />
-  <!-- Twitter Card -->
-  <meta name="twitter:card" content="summary" />
-  <meta name="twitter:title" content="Awaki Tchalim — Senior Full-Stack Engineer" />
-  <meta name="twitter:description" content="10+ years building scalable SaaS platforms & enterprise web apps." />
-  <meta name="twitter:image" content="https://awaki.tchalim.dev/assets/awaki-tchalim.jpg" />
-  <!-- Canonical -->
-  <link rel="canonical" href="https://awaki.tchalim.dev/" />
-  <!-- Favicon -->
-  <link rel="icon" href="favicon.svg" type="image/svg+xml" />
-  <!-- Fonts: preload critical weight then load full stylesheet -->
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link rel="preload" as="style"
-    href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800;900&family=JetBrains+Mono:wght@400;500&display=swap" />
-  <link
-    href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800;900&family=JetBrains+Mono:wght@400;500&display=swap"
-    rel="stylesheet" media="print" onload="this.media='all'" />
-  <noscript>
-    <link
-      href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800;900&family=JetBrains+Mono:wght@400;500&display=swap"
-      rel="stylesheet" />
-  </noscript>
-  <link rel="stylesheet" href="style.css" />
-  <!-- reCAPTCHA: lazy-loaded when contact section enters viewport (see app.js) -->
-  <!-- JSON-LD Structured Data -->
-  <script type="application/ld+json">
-  {
-    "@context": "https://schema.org",
-    "@graph": [
-      {
-        "@type": "WebSite",
-        "name": "Awaki Tchalim — Portfolio",
-        "url": "https://awaki.tchalim.dev",
-        "inLanguage": ["en", "fr"]
-      },
-      {
-        "@type": "Person",
-        "name": "Awaki Tchalim",
-        "url": "https://awaki.tchalim.dev",
-        "image": "https://awaki.tchalim.dev/assets/awaki-tchalim.jpg",
-        "jobTitle": "Senior Full-Stack Software Engineer",
-        "email": "awaki@tchalim.dev",
-        "sameAs": [
-          "https://www.linkedin.com/in/awaki-tchalim/"
-        ],
-        "knowsAbout": ["Laravel", "Vue.js", "PHP", "Docker", "REST API", "Flutter", "SaaS", "PostgreSQL", "MySQL"],
-        "worksFor": {
-          "@type": "Organization",
-          "name": "ARM Ltd (Mauritius)"
-        },
-        "alumniOf": {
-          "@type": "EducationalOrganization",
-          "name": "IAI Togo"
-        },
-        "nationality": {
-          "@type": "Country",
-          "name": "Togo"
-        }
-      }
-    ]
-  }
-  </script>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Awaki Tchalim, senior full-stack engineer (Laravel, Vue.js)</title>
+<meta name="description" content="Senior full-stack engineer based in Lomé. Since 2014 I have built and run SaaS platforms with Laravel and Vue.js for teams in Canada, France and Mauritius: payments, banking files, e-health.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Awaki Tchalim, senior full-stack engineer">
+<meta property="og:description" content="SaaS platforms with Laravel and Vue.js, built and run for teams in Canada, France and Mauritius since 2014.">
+<meta property="og:url" content="https://awaki.tchalim.dev/">
+<meta property="og:image" content="https://awaki.tchalim.dev/assets/awaki-tchalim.jpg">
+<meta property="og:locale" content="en_US">
+<meta property="og:locale:alternate" content="fr_FR">
+<meta name="twitter:card" content="summary">
+<link rel="canonical" href="https://awaki.tchalim.dev/">
+<link rel="icon" href="favicon.svg?v=20261208" type="image/svg+xml">
+<script>
+  (function () {
+    var l = null;
+    try { l = localStorage.getItem('at-lang'); } catch (e) {}
+    if (l !== 'fr' && l !== 'en') l = (navigator.language || 'en').toLowerCase().indexOf('fr') === 0 ? 'fr' : 'en';
+    document.documentElement.setAttribute('data-lang', l);
+    document.documentElement.lang = l;
+  })();
+</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700&family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css?v=20261208">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Person",
+  "name": "Awaki Tchalim",
+  "url": "https://awaki.tchalim.dev/",
+  "image": "https://awaki.tchalim.dev/assets/awaki-tchalim.jpg",
+  "jobTitle": "Senior Full-Stack Software Engineer",
+  "email": "awaki@tchalim.dev",
+  "address": { "@type": "PostalAddress", "addressLocality": "Lomé", "addressCountry": "TG" },
+  "sameAs": ["https://www.linkedin.com/in/awaki-tchalim/"],
+  "knowsAbout": ["Laravel", "PHP", "Vue.js", "Flutter", "WordPress", "Docker", "REST API", "SaaS", "MySQL"],
+  "knowsLanguage": ["fr", "en"],
+  "worksFor": { "@type": "Organization", "name": "Latactik Agency" },
+  "alumniOf": { "@type": "EducationalOrganization", "name": "DEFITECH University" }
+}
+</script>
 </head>
-
 <body>
-  <script>
-    // Prevent FOUC: apply theme before first paint
-    (function () {
-      var t = localStorage.getItem('at-theme');
-      if (!t) t = 'dark';
-      document.documentElement.setAttribute('data-theme', t);
-    })();
-  </script>
+<a class="skip" href="#main"><span class="en">Skip to content</span><span class="fr" lang="fr">Aller au contenu</span></a>
 
-  <!-- ===== CURSOR ===== -->
-  <div id="cursor"></div>
-  <div id="cursor-trail"></div>
-
-  <!-- ===== LIGHTBOX ===== -->
-  <div id="lightbox" role="dialog" aria-modal="true" aria-label="Photo d'Awaki Tchalim">
-    <div id="lightbox-backdrop"></div>
-    <div id="lightbox-inner">
-      <img id="lightbox-img" src="assets/awaki-tchalim.jpg" alt="Awaki Tchalim — Senior Full-Stack Engineer" />
-      <p id="lightbox-caption">Awaki Tchalim — Senior Full-Stack Engineer</p>
+<header class="site-head">
+  <div class="wrap head-inner">
+    <a class="brand" href="#top">Awaki Tchalim</a>
+    <nav class="nav" aria-label="Sections">
+      <a href="#work"><span class="en">Work</span><span class="fr" lang="fr">Réalisations</span></a>
+      <a href="#experience"><span class="en">Experience</span><span class="fr" lang="fr">Parcours</span></a>
+      <a href="#stack"><span class="en">Stack</span><span class="fr" lang="fr">Compétences</span></a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <div class="lang" role="group" aria-label="Language / Langue">
+      <button type="button" data-set-lang="fr" aria-pressed="false">FR</button>
+      <button type="button" data-set-lang="en" aria-pressed="true">EN</button>
     </div>
-    <button id="lightbox-close" aria-label="Fermer">
-      <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
-        <line x1="18" y1="6" x2="6" y2="18" />
-        <line x1="6" y1="6" x2="18" y2="18" />
-      </svg>
-    </button>
   </div>
+</header>
 
-  <!-- ===== NAV ===== -->
-  <nav id="navbar">
-    <div class="nav-inner">
-      <a href="#hero" class="nav-logo">
-        <span class="logo-at">AT</span>
-        <span class="logo-dot"></span>
-      </a>
-
-      <ul class="nav-links" id="navLinks">
-        <li><a href="#about" data-en="About" data-fr="Profil">About</a></li>
-        <li><a href="#skills" data-en="Skills" data-fr="Compétences">Skills</a></li>
-        <li><a href="#experience" data-en="Experience" data-fr="Expériences">Experience</a></li>
-        <li><a href="#projects" data-en="Projects" data-fr="Projets">Projects</a></li>
-        <li><a href="#education" data-en="Education" data-fr="Formation">Education</a></li>
-        <li><a href="#contact" data-en="Contact" data-fr="Contact">Contact</a></li>
-      </ul>
-
-      <div class="nav-actions">
-        <button id="langToggle" class="lang-btn" aria-label="Toggle language">
-          <span id="langIcon" class="lang-icon">FR</span>
-        </button>
-        <button id="themeToggle" class="theme-toggle" aria-label="Toggle dark/light mode">
-          <span class="theme-toggle-track">
-            <span class="theme-toggle-thumb">
-              <svg class="theme-icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
-                stroke-linecap="round" stroke-linejoin="round">
-                <circle cx="12" cy="12" r="5" />
-                <line x1="12" y1="1" x2="12" y2="3" />
-                <line x1="12" y1="21" x2="12" y2="23" />
-                <line x1="4.22" y1="4.22" x2="5.64" y2="5.64" />
-                <line x1="18.36" y1="18.36" x2="19.78" y2="19.78" />
-                <line x1="1" y1="12" x2="3" y2="12" />
-                <line x1="21" y1="12" x2="23" y2="12" />
-                <line x1="4.22" y1="19.78" x2="5.64" y2="18.36" />
-                <line x1="18.36" y1="5.64" x2="19.78" y2="4.22" />
-              </svg>
-              <svg class="theme-icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
-                stroke-linecap="round" stroke-linejoin="round">
-                <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z" />
-              </svg>
-            </span>
-          </span>
-        </button>
-        <a href="#contact" class="btn-hire" data-en="Hire Me" data-fr="Me contacter">Hire Me</a>
-        <button class="nav-burger" id="burger" aria-label="Menu">
-          <span></span><span></span><span></span>
-        </button>
-      </div>
+<main id="main">
+<section class="hero wrap" id="top">
+  <div class="hero-text">
+    <p class="kicker">Lomé, Togo · UTC+0 · <span class="en">French, English</span><span class="fr" lang="fr">Français, anglais</span></p>
+    <h1><span class="en">Senior full-stack engineer for SaaS platforms that move money and hold sensitive records.</span><span class="fr" lang="fr">Développeur full-stack senior, pour les plateformes SaaS qui font circuler de l'argent et gèrent des données sensibles.</span></h1>
+    <p class="en lead">I'm Awaki Tchalim. Since 2014 I have designed, built and run web platforms with Laravel and Vue.js, mostly remotely for teams in Canada, France and Mauritius. I take a product from the data model to the production server, and I stay to maintain it.</p><p class="fr lead" lang="fr">Je m'appelle Awaki Tchalim. Depuis 2014, je conçois, développe et exploite des plateformes web en Laravel et Vue.js, le plus souvent à distance pour des équipes au Canada, en France et à Maurice. Je prends un produit du modèle de données jusqu'au serveur de production, et je reste pour le maintenir.</p>
+    <div class="actions">
+      <a class="btn btn-solid" href="#contact"><span class="en">Write to me</span><span class="fr" lang="fr">M'écrire</span></a>
+      <a class="btn en" href="assets/cv/cv-awaki-tchalim-en-2026.pdf" download>Download my CV (PDF)</a>
+      <a class="btn fr" lang="fr" href="assets/cv/cv-awaki-tchalim-fr-2026.pdf" download>Télécharger mon CV (PDF)</a>
     </div>
-  </nav>
+    <p class="avail"><span class="dot" aria-hidden="true"></span><span class="en">Open to freelance missions and remote roles.</span><span class="fr" lang="fr">Disponible pour des missions freelance et des postes à distance.</span></p>
+  </div>
+  <figure class="portrait">
+    <img src="assets/awaki-tchalim.jpg" alt="Awaki Tchalim" width="900" height="900">
+  </figure>
+</section>
 
-  <!-- ===== HERO ===== -->
-  <section id="hero">
-    <canvas id="particleCanvas"></canvas>
-    <div class="hero-content">
-      <div class="hero-text">
-        <div class="hero-tag" data-en="Senior Full-Stack Engineer" data-fr="Ingénieur Full-Stack Senior">Senior
-          Full-Stack Engineer</div>
-        <h1>Awaki <span class="gradient-text">Tchalim</span></h1>
-        <p class="hero-tagline"
-          data-en="10+ years crafting scalable SaaS platforms, enterprise APIs &amp; high-impact digital products."
-          data-fr="10+ ans à concevoir des plateformes SaaS, APIs d'entreprise &amp; produits digitaux à fort impact.">
-          10+ years crafting scalable SaaS platforms, enterprise APIs &amp; high-impact digital products.
-        </p>
-        <div class="hero-stack">
-          <span>Laravel</span><span>Vue.js</span><span>Docker</span><span>REST API</span><span>Flutter</span>
+<section class="facts wrap" aria-label="Key figures">
+  <dl>
+    <div><dt>2014</dt><dd><span class="en">first software shipped to production</span><span class="fr" lang="fr">premier logiciel mis en production</span></dd></div>
+    <div><dt>50+</dt><dd><span class="en">platforms, SaaS systems and websites delivered</span><span class="fr" lang="fr">plateformes, systèmes SaaS et sites web livrés</span></dd></div>
+    <div><dt>7</dt><dd><span class="en">developers on the largest team I have led</span><span class="fr" lang="fr">développeurs dans la plus grande équipe que j'ai dirigée</span></dd></div>
+    <div><dt>4</dt><dd><span class="en">client countries: Canada, France, Mauritius, Togo</span><span class="fr" lang="fr">pays clients : Canada, France, Maurice, Togo</span></dd></div>
+  </dl>
+</section>
+
+<section class="block wrap" id="what">
+  <h2 class="label"><span class="en">What I do</span><span class="fr" lang="fr">Ce que je fais</span></h2>
+  <div class="what-grid"><div class="what-item"><h3><span class="en">SaaS back ends</span><span class="fr" lang="fr">Back ends SaaS</span></h3><p class="en">Modular Laravel architecture: packages reused from one platform to the next, REST APIs documented with Swagger, MySQL schemas that hold up under load.</p><p class="fr" lang="fr">Architecture Laravel modulaire : des paquets réutilisés d'une plateforme à l'autre, des API REST documentées avec Swagger, des schémas MySQL qui tiennent la charge.</p></div><div class="what-item"><h3><span class="en">Payment and banking integrations</span><span class="fr" lang="fr">Intégrations de paiement et bancaires</span></h3><p class="en">QuickBooks accounting sync, Nuvei and Stripe payments, OneSpan e-signature, National Bank of Canada DPA/PPA files over SFTP, Twilio SMS, MailJet email.</p><p class="fr" lang="fr">Synchronisation comptable QuickBooks, paiements Nuvei et Stripe, signature électronique OneSpan, fichiers DPA/PPA de la Banque Nationale du Canada par SFTP, SMS Twilio, e-mails MailJet.</p></div><div class="what-item"><h3><span class="en">Web and mobile front ends</span><span class="fr" lang="fr">Interfaces web et mobiles</span></h3><p class="en">Vue.js and Tailwind on the web, Flutter on mobile for the past five years, WordPress and WooCommerce for corporate sites and shops.</p><p class="fr" lang="fr">Vue.js et Tailwind pour le web, Flutter pour le mobile depuis cinq ans, WordPress et WooCommerce pour les sites d'entreprise et les boutiques.</p></div><div class="what-item"><h3><span class="en">Team lead and production</span><span class="fr" lang="fr">Encadrement et production</span></h3><p class="en">I have led Agile teams of up to seven developers: architecture standards, code review, delivery. I also run what I ship, on Docker and Linux servers.</p><p class="fr" lang="fr">J'ai encadré des équipes Agile jusqu'à sept développeurs : standards d'architecture, revue de code, livraison. J'exploite aussi ce que je livre, sur Docker et des serveurs Linux.</p></div></div>
+</section>
+
+<section class="block wrap" id="work">
+  <h2 class="label"><span class="en">Selected work</span><span class="fr" lang="fr">Réalisations</span></h2>
+  <div class="work-list">
+<article class="work-row">
+        <div class="work-meta"><span><span class="en">Latactik Agency, Québec</span><span class="fr" lang="fr">Latactik Agency, Québec</span></span><span><span class="en">Since 2026</span><span class="fr" lang="fr">Depuis 2026</span></span></div>
+        <div class="work-body">
+          <h3>Again</h3>
+          <p class="en">A Québec auction marketplace for second-hand items where each sale benefits a partner charity foundation. Live bidding, Stripe payments, shipping labels, a French and English public portal and a full back office.</p><p class="fr" lang="fr">Une place de marché d'encans au Québec pour les objets de seconde main, où chaque vente profite à une fondation partenaire. Enchères en temps réel, paiements Stripe, étiquettes d'expédition, portail public en français et en anglais, back-office complet.</p>
+          <dl class="work-facts"><div><dt><span class="en">My part</span><span class="fr" lang="fr">Mon rôle</span></dt><dd><span class="en">Lead developer: REST API, public portal, back office, Docker environment</span><span class="fr" lang="fr">Développeur principal : API REST, portail public, back-office, environnement Docker</span></dd></div></dl>
+          <div class="work-foot"><ul class="tags"><li>Laravel</li><li>Nuxt</li><li>Filament</li><li>Stripe</li><li>Docker</li></ul><a class="work-link" href="https://again.auction/" target="_blank" rel="noopener">again.auction <span aria-hidden="true">↗</span></a></div>
         </div>
-        <div class="hero-cta">
-          <a href="#experience" class="btn-primary" data-en="View Experience" data-fr="Voir les expériences">View
-            Experience</a>
-          <a href="#contact" class="btn-ghost" data-en="Get in Touch" data-fr="Me contacter">Get in Touch</a>
-          <a href="assets/cv/cv-awaki-tchalim-en-2026.pdf" download class="btn-cv-download" id="heroCvBtn"
-            data-en="Download CV" data-fr="Télécharger CV" data-href-en="assets/cv/cv-awaki-tchalim-en-2026.pdf"
-            data-href-fr="assets/cv/cv-awaki-tchalim-fr-2026.pdf">
-            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
-              stroke-linecap="round" stroke-linejoin="round">
-              <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4" />
-              <polyline points="7 10 12 15 17 10" />
-              <line x1="12" y1="15" x2="12" y2="3" />
-            </svg>
-            Download CV
-          </a>
-        </div>
-      </div>
-      <div class="hero-visual">
-        <div class="avatar-ring">
-          <div class="ring r1"></div>
-          <div class="ring r2"></div>
-          <div class="ring r3"></div>
-          <div class="avatar-core">
-            <img src="assets/awaki-tchalim.jpg" alt="Awaki Tchalim" class="avatar-img" id="avatarTrigger"
-              title="Voir la photo" />
-            <div class="avatar-glow"></div>
-          </div>
-        </div>
-        <div class="hero-stats">
-          <div class="stat">
-            <span class="stat-num" data-target="10">0</span><span class="stat-plus">+</span>
-            <span class="stat-label" data-en="Years Exp." data-fr="Ans d'exp.">Years Exp.</span>
-          </div>
-          <!--div class="stat">
-            <span class="stat-num" data-target="132">0</span><span class="stat-plus">+</span>
-            <span class="stat-label" data-en="Platforms Built" data-fr="Plateformes">Platforms Built</span>
-          </div-->
-          <div class="stat">
-            <span class="stat-num" data-target="5">0</span><span class="stat-plus">+</span>
-            <span class="stat-label" data-en="Countries" data-fr="Pays">Countries</span>
-          </div>
-        </div>
-      </div>
-    </div>
-    <div class="hero-scroll-hint">
-      <span data-en="Scroll" data-fr="Défiler">Scroll</span>
-      <div class="scroll-line"></div>
-    </div>
-  </section>
-
-  <!-- ===== ABOUT ===== -->
-  <section id="about" class="section">
-    <div class="container">
-      <div class="section-header">
-        <span class="section-tag" data-en="Who I Am" data-fr="Qui suis-je">Who I Am</span>
-        <h2 data-en="About Me" data-fr="À propos">About Me</h2>
-      </div>
-      <div class="about-grid">
-        <div class="about-text">
-          <p data-en="Senior Full-Stack Software Engineer with 10+ years of experience designing and delivering scalable SaaS platforms, enterprise web applications, and API-driven systems. Expert in PHP (Laravel) and JavaScript (Vue.js), with a deep focus on modular architecture and high-performance backends."
-            data-fr="Ingénieur logiciel Full-Stack Senior avec plus de 10 années d'expérience dans la conception et le développement de plateformes SaaS, d'applications web complexes et de systèmes basés sur des API REST sécurisées. Spécialisé en PHP (Laravel) et JavaScript (Vue.js), avec une attention particulière à la modularité et la performance.">
-            Senior Full-Stack Software Engineer with 10+ years of experience designing and delivering scalable SaaS
-            platforms, enterprise web applications, and API-driven systems. Expert in PHP (Laravel) and JavaScript
-            (Vue.js), with a deep focus on modular architecture and high-performance backends.
-          </p>
-          <p data-en="I've led Agile teams of up to 7 developers, architected 30+ platforms across fintech, e-health, municipal services, and digital marketplaces, and delivered robust remote collaboration with Canadian and European companies."
-            data-fr="J'ai dirigé des équipes Agile jusqu'à 7 développeurs, conçu 30+ plateformes dans la fintech, l'e-santé, les services municipaux et les marketplaces digitales, en collaborant à distance avec des entreprises canadiennes et européennes.">
-            I've led Agile teams of up to 7 developers, architected 30+ platforms across fintech, e-health, municipal
-            services, and digital marketplaces, and delivered robust remote collaboration with Canadian and European
-            companies.
-          </p>
-          <div class="about-badges">
-            <div class="badge">
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
-                <path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5" />
-              </svg>
-              <span data-en="Remote-first mindset" data-fr="Remote-first">Remote-first mindset</span>
-            </div>
-            <div class="badge">
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
-                <circle cx="12" cy="12" r="10" />
-                <path
-                  d="M2 12h20M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z" />
-              </svg>
-              <span data-en="Open to relocation" data-fr="Relocation possible">Open to relocation</span>
-            </div>
-            <div class="badge">
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
-                <path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2" />
-                <circle cx="9" cy="7" r="4" />
-                <path d="M23 21v-2a4 4 0 0 0-3-3.87M16 3.13a4 4 0 0 1 0 7.75" />
-              </svg>
-              <span data-en="Team leadership & code review" data-fr="Leadership technique &amp; revue de code">Team
-                leadership &amp; code review</span>
-            </div>
-          </div>
-        </div>
-        <div class="about-info-card glass-card">
-          <div class="info-row">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
-              <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z" />
-              <circle cx="12" cy="10" r="3" />
-            </svg>
-            <div>
-              <span class="info-label" data-en="Location" data-fr="Localisation">Location</span>
-              <span class="info-val">Lomé, Togo</span>
-            </div>
-          </div>
-          <div class="info-row">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
-              <path
-                d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.69 13.4 19.79 19.79 0 0 1 1.6 4.81 2 2 0 0 1 3.6 2.6h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.69 2.81a2 2 0 0 1-.45 2.11L7.91 10.1a16 16 0 0 0 6 6l.91-.91a2 2 0 0 1 2.11-.45c.91.33 1.85.56 2.81.69A2 2 0 0 1 21.5 17.5l.42-.58z" />
-            </svg>
-            <div>
-              <span class="info-label">Phone</span>
-              <span class="info-val">+228 91 41 25 05</span>
-            </div>
-          </div>
-          <div class="info-row">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
-              <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z" />
-              <polyline points="22,6 12,13 2,6" />
-            </svg>
-            <div>
-              <span class="info-label">Email</span>
-              <span class="info-val"><a href="mailto:awaki@tchalim.dev">awaki@tchalim.dev</a></span>
-            </div>
-          </div>
-          <div class="info-row">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
-              <path d="M21 2H3v16h5v4l4-4h5l4-4V2zm-10 9V7m5 4V7" />
-            </svg>
-            <div>
-              <span class="info-label" data-en="Languages" data-fr="Langues">Languages</span>
-              <span class="info-val" data-en="French (Native) · English (Professional)"
-                data-fr="Français (natif) · Anglais (professionnel)">French (Native) · English (Professional)</span>
-            </div>
-          </div>
-          <a href="#contact" class="btn-primary w-full" data-en="Get in Touch" data-fr="Me contacter">Get in Touch</a>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- ===== SKILLS ===== -->
-  <section id="skills" class="section section-alt">
-    <div class="container">
-      <div class="section-header">
-        <span class="section-tag" data-en="What I Master" data-fr="Ce que je maîtrise">What I Master</span>
-        <h2 data-en="Core Skills" data-fr="Compétences">Core Skills</h2>
-      </div>
-      <div class="skills-grid">
-
-        <div class="skill-category glass-card reveal">
-          <div class="skill-cat-header">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
-              <rect x="2" y="3" width="20" height="14" rx="2" ry="2" />
-              <line x1="8" y1="21" x2="16" y2="21" />
-              <line x1="12" y1="17" x2="12" y2="21" />
-            </svg>
-            <h3 data-en="Backend" data-fr="Backend">Backend</h3>
-          </div>
-          <div class="skill-bars">
-            <div class="skill-bar-item">
-              <div class="skill-bar-top"><span>Laravel / PHP</span><span>8 ans</span></div>
-              <div class="skill-bar-track">
-                <div class="skill-bar-fill" style="--w:95%"></div>
-              </div>
-            </div>
-            <div class="skill-bar-item">
-              <div class="skill-bar-top"><span>Slim Framework</span><span></span></div>
-              <div class="skill-bar-track">
-                <div class="skill-bar-fill" style="--w:80%"></div>
-              </div>
-            </div>
-            <div class="skill-bar-item">
-              <div class="skill-bar-top"><span>REST API / Swagger</span><span></span></div>
-              <div class="skill-bar-track">
-                <div class="skill-bar-fill" style="--w:92%"></div>
-              </div>
-            </div>
-            <div class="skill-bar-item">
-              <div class="skill-bar-top"><span>MySQL / MariaDB</span><span></span></div>
-              <div class="skill-bar-track">
-                <div class="skill-bar-fill" style="--w:88%"></div>
-              </div>
-            </div>
-          </div>
-        </div>
-
-        <div class="skill-category glass-card reveal">
-          <div class="skill-cat-header">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
-              <polyline points="16 18 22 12 16 6" />
-              <polyline points="8 6 2 12 8 18" />
-            </svg>
-            <h3 data-en="Frontend" data-fr="Frontend">Frontend</h3>
-          </div>
-          <div class="skill-bars">
-            <div class="skill-bar-item">
-              <div class="skill-bar-top"><span>Vue.js</span><span>8 ans</span></div>
-              <div class="skill-bar-track">
-                <div class="skill-bar-fill" style="--w:94%"></div>
-              </div>
-            </div>
-            <div class="skill-bar-item">
-              <div class="skill-bar-top"><span>JavaScript (ES6+)</span><span></span></div>
-              <div class="skill-bar-track">
-                <div class="skill-bar-fill" style="--w:90%"></div>
-              </div>
-            </div>
-            <div class="skill-bar-item">
-              <div class="skill-bar-top"><span>Tailwind / Bootstrap</span><span></span></div>
-              <div class="skill-bar-track">
-                <div class="skill-bar-fill" style="--w:88%"></div>
-              </div>
-            </div>
-            <div class="skill-bar-item">
-              <div class="skill-bar-top"><span>HTML5 / CSS3</span><span></span></div>
-              <div class="skill-bar-track">
-                <div class="skill-bar-fill" style="--w:92%"></div>
-              </div>
-            </div>
-          </div>
-        </div>
-
-        <div class="skill-category glass-card reveal">
-          <div class="skill-cat-header">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
-              <rect x="5" y="2" width="14" height="20" rx="2" ry="2" />
-              <line x1="12" y1="18" x2="12.01" y2="18" />
-            </svg>
-            <h3 data-en="Mobile" data-fr="Mobile">Mobile</h3>
-          </div>
-          <div class="skill-bars">
-            <div class="skill-bar-item">
-              <div class="skill-bar-top"><span>Flutter / Dart</span><span>5 ans</span></div>
-              <div class="skill-bar-track">
-                <div class="skill-bar-fill" style="--w:82%"></div>
-              </div>
-            </div>
-          </div>
-        </div>
-
-        <div class="skill-category glass-card reveal">
-          <div class="skill-cat-header">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
-              <path d="M20 7H4a2 2 0 0 0-2 2v7a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V9a2 2 0 0 0-2-2z" />
-              <path d="M16 21V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16" />
-            </svg>
-            <h3 data-en="DevOps & Infra" data-fr="DevOps & Infra">DevOps &amp; Infra</h3>
-          </div>
-          <div class="skill-bars">
-            <div class="skill-bar-item">
-              <div class="skill-bar-top"><span>Docker</span><span></span></div>
-              <div class="skill-bar-track">
-                <div class="skill-bar-fill" style="--w:85%"></div>
-              </div>
-            </div>
-            <div class="skill-bar-item">
-              <div class="skill-bar-top"><span>Linux Server Admin</span><span></span></div>
-              <div class="skill-bar-track">
-                <div class="skill-bar-fill" style="--w:80%"></div>
-              </div>
-            </div>
-            <div class="skill-bar-item">
-              <div class="skill-bar-top"><span>VPS / SFTP / CI pipelines</span><span></span></div>
-              <div class="skill-bar-track">
-                <div class="skill-bar-fill" style="--w:75%"></div>
-              </div>
-            </div>
-          </div>
-        </div>
-
-        <div class="skill-category glass-card reveal">
-          <div class="skill-cat-header">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
-              <path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5" />
-            </svg>
-            <h3 data-en="Architecture" data-fr="Architecture">Architecture</h3>
-          </div>
-          <div class="skill-bars">
-            <div class="skill-bar-item">
-              <div class="skill-bar-top"><span data-en="SaaS Platform Design" data-fr="Conception SaaS">SaaS Platform
-                  Design</span><span></span></div>
-              <div class="skill-bar-track">
-                <div class="skill-bar-fill" style="--w:90%"></div>
-              </div>
-            </div>
-            <div class="skill-bar-item">
-              <div class="skill-bar-top"><span data-en="Modular Laravel Packages"
-                  data-fr="Packages Laravel modulaires">Modular Laravel Packages</span><span></span></div>
-              <div class="skill-bar-track">
-                <div class="skill-bar-fill" style="--w:88%"></div>
-              </div>
-            </div>
-            <div class="skill-bar-item">
-              <div class="skill-bar-top"><span data-en="Agile Team Leadership" data-fr="Leadership Agile">Agile Team
-                  Leadership</span><span></span></div>
-              <div class="skill-bar-track">
-                <div class="skill-bar-fill" style="--w:87%"></div>
-              </div>
-            </div>
-          </div>
-        </div>
-
-        <div class="skill-category glass-card reveal">
-          <div class="skill-cat-header">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
-              <circle cx="12" cy="12" r="3" />
-              <path
-                d="M19.07 4.93l-1.41 1.41M5.34 17.66l-1.41 1.41M2 12h2M20 12h2M5.34 6.34l1.41 1.41M18.07 17.07l1.41 1.41M12 2v2M12 20v2" />
-            </svg>
-            <h3 data-en="Integrations" data-fr="Intégrations">Integrations</h3>
-          </div>
-          <div class="skill-tags">
-            <span>QuickBooks</span>
-            <span>Nuvei</span>
-            <span>OneSpan</span>
-            <span>Twilio</span>
-            <span>MailJet</span>
-            <span>Stripe</span>
-            <span>WooCommerce</span>
-            <span>Intélligence Artificielle</span>
-          </div>
-        </div>
-
-      </div>
-    </div>
-  </section>
-
-  <!-- ===== EXPERIENCE ===== -->
-  <section id="experience" class="section">
-    <div class="container">
-      <div class="section-header">
-        <span class="section-tag" data-en="My Journey" data-fr="Mon parcours">My Journey</span>
-        <h2 data-en="Experience" data-fr="Expériences">Experience</h2>
-      </div>
-
-      <div class="timeline">
-
-        <!-- Latactik -->
-        <div class="timeline-item reveal">
-          <div class="timeline-dot"></div>
-          <div class="timeline-card glass-card">
-            <div class="timeline-header">
-              <div>
-                <h3 data-en="Senior Full-Stack Developer" data-fr="Développeur Full-Stack Senior">Senior Full-Stack
-                  Developer</h3>
-                <div class="timeline-company">
-                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
-                    <rect x="2" y="7" width="20" height="14" rx="2" />
-                    <path d="M16 7V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v2" />
-                  </svg>
-                  <span>Latactik Agency — Canada (Remote)</span>
-                </div>
-              </div>
-              <div class="timeline-period">
-                <span class="period-badge" data-en="Jul 2024 — Present" data-fr="Juil 2024 — Actuel">Jul 2024 —
-                  Present</span>
-                <span class="current-badge" data-en="Current" data-fr="Actuel">Current</span>
-              </div>
-            </div>
-            <ul class="timeline-list">
-              <li
-                data-en="Designed and developed modular SaaS packages (ElixioConnect) deployed across multiple enterprise platforms."
-                data-fr="Conception de modules SaaS réutilisables (ElixioConnect) déployés sur plusieurs plateformes.">
-                Designed and developed modular SaaS packages (ElixioConnect) deployed across multiple enterprise
-                platforms.</li>
-              <li
-                data-en="Led backend integrations: QuickBooks, Nuvei payment gateway, OneSpan e-signature, and National Bank of Canada DPA/PPA file processing via SFTP."
-                data-fr="Intégrations backend : QuickBooks, Nuvei, OneSpan, et traitements DPA/PPA avec la Banque Nationale du Canada par SFTP.">
-                Led backend integrations: QuickBooks, Nuvei payment gateway, OneSpan e-signature, and National Bank of
-                Canada DPA/PPA file processing via SFTP.</li>
-              <li
-                data-en="Contributed to GoVPT — a Québec municipal tax-sale platform — and Kampwise, a camping management platform."
-                data-fr="Contribué à GoVPT (ventes de taxes municipales au Québec) et Kampwise (gestion de terrains de camping).">
-                Contributed to GoVPT — a Québec municipal tax-sale platform — and Kampwise, a camping management
-                platform.</li>
-              <li data-en="Improved platform performance and scalability through modular Laravel architecture."
-                data-fr="Amélioration des performances via une architecture Laravel modulaire.">Improved platform
-                performance and scalability through modular Laravel architecture.</li>
-            </ul>
-            <div class="timeline-tags">
-              <span>Laravel</span><span>Vue.js</span><span>MySQL</span><span>Docker</span><span>Python</span><span>REST
-                APIs</span>
-            </div>
-          </div>
-        </div>
-
-        <!-- Observia -->
-        <div class="timeline-item reveal">
-          <div class="timeline-dot"></div>
-          <div class="timeline-card glass-card">
-            <div class="timeline-header">
-              <div>
-                <h3 data-en="Full-Stack Developer" data-fr="Développeur Full-Stack">Full-Stack Developer</h3>
-                <div class="timeline-company">
-                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
-                    <rect x="2" y="7" width="20" height="14" rx="2" />
-                    <path d="M16 7V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v2" />
-                  </svg>
-                  <span>Observia Group — France (Remote)</span>
-                </div>
-              </div>
-              <div class="timeline-period">
-                <span class="period-badge">Nov 2023 — Aug 2024</span>
-              </div>
-            </div>
-            <ul class="timeline-list">
-              <li
-                data-en="Developed e-health digital platforms for patient engagement and treatment adherence (Novartis PRO, NOA)."
-                data-fr="Développement de plateformes e-santé pour le suivi patient et l'adhérence aux traitements (Novartis PRO, NOA).">
-                Developed e-health digital platforms for patient engagement and treatment adherence (Novartis PRO, NOA).
-              </li>
-              <li data-en="Delivered secure healthcare-oriented web applications for major pharmaceutical stakeholders."
-                data-fr="Applications web sécurisées pour des acteurs majeurs de l'industrie pharmaceutique.">Delivered
-                secure healthcare-oriented web applications for major pharmaceutical stakeholders.</li>
-              <li data-en="Implemented responsive front-end interfaces and optimized backend performance."
-                data-fr="Interfaces frontend responsives et optimisation des performances backend.">Implemented
-                responsive front-end interfaces and optimized backend performance.</li>
-            </ul>
-            <div class="timeline-tags">
-              <span>Laravel</span><span>Vue.js</span><span>Docker</span><span>Tailwind</span><span>MySQL</span>
-            </div>
-          </div>
-        </div>
-
-        <!-- ITVOG -->
-        <div class="timeline-item reveal">
-          <div class="timeline-dot"></div>
-          <div class="timeline-card glass-card">
-            <div class="timeline-header">
-              <div>
-                <h3 data-en="Lead Full-Stack Developer" data-fr="Lead Développeur Full-Stack">Lead Full-Stack Developer
-                </h3>
-                <div class="timeline-company">
-                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
-                    <rect x="2" y="7" width="20" height="14" rx="2" />
-                    <path d="M16 7V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v2" />
-                  </svg>
-                  <span>ITVOG — Togo</span>
-                </div>
-              </div>
-              <div class="timeline-period">
-                <span class="period-badge">Aug 2019 — Jul 2024</span>
-              </div>
-            </div>
-            <ul class="timeline-list">
-              <li
-                data-en="Led an Agile team of 7 developers — defined architecture standards and code quality processes."
-                data-fr="Direction d'une équipe Agile de 7 développeurs — standards d'architecture et processus qualité.">
-                Led an Agile team of 7 developers — defined architecture standards and code quality processes.</li>
-              <li
-                data-en="Delivered 30+ web platforms and SaaS systems, including TALKAG.COM (social network) and marketplace applications."
-                data-fr="Livraison de 30+ plateformes web et SaaS, dont TALKAG.COM (réseau social) et des marketplaces.">
-                Delivered 30+ web platforms and SaaS systems, including TALKAG.COM (social network) and marketplace
-                applications.</li>
-              <li data-en="Managed Linux production servers and deployment pipelines."
-                data-fr="Administration des serveurs de production Linux et pipelines de déploiement.">Managed Linux
-                production servers and deployment pipelines.</li>
-            </ul>
-            <div class="timeline-tags">
-              <span>Laravel</span><span>Slim</span><span>Vue.js</span><span>WordPress</span><span>MySQL</span><span>Swagger</span>
-            </div>
-          </div>
-        </div>
-
-        <!-- ARM Mauritius -->
-        <div class="timeline-item reveal">
-          <div class="timeline-dot"></div>
-          <div class="timeline-card glass-card">
-            <div class="timeline-header">
-              <div>
-                <h3 data-en="Full-Stack Developer (Part-time Remote)" data-fr="Développeur Full-Stack (Remote)">
-                  Full-Stack Developer (Part-time Remote)</h3>
-                <div class="timeline-company">
-                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
-                    <rect x="2" y="7" width="20" height="14" rx="2" />
-                    <path d="M16 7V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v2" />
-                  </svg>
-                  <span>ARM Mauritius — Mauritius (Remote)</span>
-                </div>
-              </div>
-              <div class="timeline-period">
-                <span class="period-badge">Nov 2019 — Sep 2020</span>
-              </div>
-            </div>
-            <ul class="timeline-list">
-              <li data-en="Built and maintained 12+ corporate and e-commerce websites (WordPress/WooCommerce)."
-                data-fr="Création et maintenance de 12+ sites corporate et e-commerce (WordPress/WooCommerce).">Built
-                and maintained 12+ corporate and e-commerce websites (WordPress/WooCommerce).</li>
-              <li data-en="SEO analysis, Google Ads &amp; Facebook Ads campaigns, and VPS server administration."
-                data-fr="Analyse SEO, campagnes Google/Facebook Ads, administration VPS.">SEO analysis, Google Ads &amp;
-                Facebook Ads campaigns, and VPS server administration.</li>
-            </ul>
-            <div class="timeline-tags">
-              <span>PHP</span><span>Vue.js</span><span>WordPress</span><span>MySQL</span><span>Twilio</span>
-            </div>
-          </div>
-        </div>
-
-        <!-- Unicom -->
-        <div class="timeline-item reveal">
-          <div class="timeline-dot"></div>
-          <div class="timeline-card glass-card">
-            <div class="timeline-header">
-              <div>
-                <h3 data-en="Creative Lead &amp; Web Developer" data-fr="Chef Créatif &amp; Développeur Web">Creative
-                  Lead &amp; Web Developer</h3>
-                <div class="timeline-company">
-                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
-                    <rect x="2" y="7" width="20" height="14" rx="2" />
-                    <path d="M16 7V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v2" />
-                  </svg>
-                  <span>Unicom Africa — Togo</span>
-                </div>
-              </div>
-              <div class="timeline-period">
-                <span class="period-badge">Mar 2016 — Mar 2019</span>
-              </div>
-            </div>
-            <ul class="timeline-list">
-              <li data-en="Supervised multidisciplinary digital production teams (3 developers, 2 graphic designers)."
-                data-fr="Supervision d'équipes digitales multidisciplinaires (3 développeurs, 2 infographistes).">
-                Supervised multidisciplinary digital production teams (3 developers, 2 graphic designers).</li>
-              <li data-en="Delivered 11+ web platforms and large-scale communication projects."
-                data-fr="Livraison de 11+ plateformes web et projets de communication à grande échelle.">Delivered 11+
-                web platforms and large-scale communication projects.</li>
-            </ul>
-            <div class="timeline-tags">
-              <span>PHP</span><span>WordPress</span><span>JavaScript</span><span>Adobe CC</span>
-            </div>
-          </div>
-        </div>
-
-        <!-- Togo Assistance -->
-        <div class="timeline-item reveal">
-          <div class="timeline-dot"></div>
-          <div class="timeline-card glass-card">
-            <div class="timeline-header">
-              <div>
-                <h3 data-en="Application Developer" data-fr="Développeur d'Applications">Application Developer</h3>
-                <div class="timeline-company">
-                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
-                    <rect x="2" y="7" width="20" height="14" rx="2" />
-                    <path d="M16 7V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v2" />
-                  </svg>
-                  <span>Togo Assistance — Togo</span>
-                </div>
-              </div>
-              <div class="timeline-period">
-                <span class="period-badge">Apr 2014 — Feb 2016</span>
-              </div>
-            </div>
-            <ul class="timeline-list">
-              <li
-                data-en="Developed a comprehensive internal management system improving operational efficiency by 90%."
-                data-fr="Développement d'un système de gestion interne améliorant la productivité de 90%.">Developed a
-                comprehensive internal management system improving operational efficiency by 90%.</li>
-              <li data-en="Full software lifecycle: requirements gathering → design → development → deployment."
-                data-fr="Cycle complet : collecte des besoins → conception → développement → déploiement.">Full software
-                lifecycle: requirements gathering → design → development → deployment.</li>
-            </ul>
-            <div class="timeline-tags">
-              <span>Java Swing</span><span>PHP</span><span>Laravel</span><span>HTML/CSS</span>
-            </div>
-          </div>
-        </div>
-
-      </div>
-    </div>
-  </section>
-
-  <!-- ===== PROJECTS ===== -->
-  <section id="projects" class="section section-alt">
-    <div class="container">
-      <div class="section-header">
-        <span class="section-tag" data-en="Featured Work" data-fr="Projets notables">Featured Work</span>
-        <h2 data-en="Projects" data-fr="Projets">Projects</h2>
-      </div>
-      <div class="projects-grid">
-
-        <div class="project-card glass-card reveal">
-          <div class="project-icon">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
-              <path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5" />
-            </svg>
-          </div>
+      </article>
+<article class="work-row">
+        <div class="work-meta"><span><span class="en">Latactik Agency, Canada</span><span class="fr" lang="fr">Latactik Agency, Canada</span></span><span><span class="en">Since 2024</span><span class="fr" lang="fr">Depuis 2024</span></span></div>
+        <div class="work-body">
           <h3>ElixioConnect</h3>
-          <p data-en="Modular SaaS package ecosystem: QuickBooks sync, Nuvei payments, OneSpan e-signatures, National Bank DPA/PPA banking workflows, electronic wallet, and delivery integrations."
-            data-fr="Écosystème de packages SaaS modulaires : synchronisation QuickBooks, paiements Nuvei, signatures OneSpan, workflows bancaires DPA/PPA avec la BNC, portefeuille électronique.">
-            Modular SaaS package ecosystem: QuickBooks sync, Nuvei payments, OneSpan e-signatures, National Bank DPA/PPA
-            banking workflows, electronic wallet, and delivery integrations.</p>
-          <div class="project-tags"><span>Laravel</span><span>Vue.js</span><span>Docker</span><span>MySQL</span></div>
-          <a href="https://elixiosoft.com/" target="_blank" rel="noopener" class="project-link">
-            <span data-en="View Platform" data-fr="Voir la plateforme">View Platform</span>
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-              <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6" />
-              <polyline points="15 3 21 3 21 9" />
-              <line x1="10" y1="14" x2="21" y2="3" />
-            </svg>
-          </a>
+          <p class="en">A family of SaaS modules shared by several enterprise platforms: QuickBooks sync, Nuvei payments, OneSpan e-signatures, National Bank DPA/PPA banking workflows, an electronic wallet and delivery integrations.</p><p class="fr" lang="fr">Une famille de modules SaaS partagés par plusieurs plateformes d'entreprise : synchronisation QuickBooks, paiements Nuvei, signatures OneSpan, flux bancaires DPA/PPA de la Banque Nationale, portefeuille électronique et intégrations de livraison.</p>
+          <dl class="work-facts"><div><dt><span class="en">My part</span><span class="fr" lang="fr">Mon rôle</span></dt><dd><span class="en">Module design and development, back-end integrations</span><span class="fr" lang="fr">Conception et développement des modules, intégrations back-end</span></dd></div></dl>
+          <div class="work-foot"><ul class="tags"><li>Laravel</li><li>Vue.js</li><li>MySQL</li><li>Docker</li></ul><a class="work-link" href="https://elixiosoft.com/" target="_blank" rel="noopener">elixiosoft.com <span aria-hidden="true">↗</span></a></div>
         </div>
-
-        <div class="project-card glass-card reveal">
-          <div class="project-icon">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
-              <path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z" />
-              <polyline points="9 22 9 12 15 12 15 22" />
-            </svg>
-          </div>
+      </article>
+<article class="work-row">
+        <div class="work-meta"><span><span class="en">Latactik Agency, Québec</span><span class="fr" lang="fr">Latactik Agency, Québec</span></span><span><span class="en">Since 2024</span><span class="fr" lang="fr">Depuis 2024</span></span></div>
+        <div class="work-body">
           <h3>GoVPT</h3>
-          <p data-en="Quebec-based municipal tax-sale platform. High-volume platform serving municipalities for managing property tax sales and financial compliance."
-            data-fr="Plateforme québécoise de vente pour taxes municipales. Système haute volumétrie pour la conformité financière et la gestion des ventes de propriétés.">
-            Quebec-based municipal tax-sale platform. High-volume platform serving municipalities for managing property
-            tax sales and financial compliance.</p>
-          <div class="project-tags"><span>Laravel</span><span>Vue.js</span><span>MySQL</span><span>Docker</span></div>
-          <a href="https://www.govpt.ca/" target="_blank" rel="noopener" class="project-link">
-            <span data-en="View Platform" data-fr="Voir la plateforme">View Platform</span>
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-              <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6" />
-              <polyline points="15 3 21 3 21 9" />
-              <line x1="10" y1="14" x2="21" y2="3" />
-            </svg>
-          </a>
+          <p class="en">The platform Québec municipalities use to run property sales for unpaid taxes. High volumes, strict financial compliance.</p><p class="fr" lang="fr">La plateforme qu'utilisent les municipalités québécoises pour gérer les ventes d'immeubles pour défaut de paiement de taxes. Gros volumes, conformité financière stricte.</p>
+          <dl class="work-facts"><div><dt><span class="en">My part</span><span class="fr" lang="fr">Mon rôle</span></dt><dd><span class="en">Feature development and performance work</span><span class="fr" lang="fr">Développement de fonctionnalités et travail sur la performance</span></dd></div></dl>
+          <div class="work-foot"><ul class="tags"><li>Laravel</li><li>Vue.js</li><li>MySQL</li><li>Docker</li></ul><a class="work-link" href="https://www.govpt.ca/" target="_blank" rel="noopener">govpt.ca <span aria-hidden="true">↗</span></a></div>
         </div>
-
-        <div class="project-card glass-card reveal">
-          <div class="project-icon">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
-              <path d="M22 12h-4l-3 9L9 3l-3 9H2" />
-            </svg>
-          </div>
-          <h3>Observia E-Health</h3>
-          <p data-en="Patient engagement and treatment adherence platforms for the pharmaceutical industry. Included Novartis PRO and NOA healthcare programs."
-            data-fr="Plateformes d'engagement patient et d'adhérence aux traitements pour l'industrie pharmaceutique. Programmes Novartis PRO et NOA.">
-            Patient engagement and treatment adherence platforms for the pharmaceutical industry. Included Novartis PRO
-            and NOA healthcare programs.</p>
-          <div class="project-tags"><span>Laravel</span><span>Vue.js</span><span>Tailwind</span><span>Docker</span>
-          </div>
-          <a href="https://observia-group.com/" target="_blank" rel="noopener" class="project-link">
-            <span data-en="View Company" data-fr="Voir l'entreprise">View Company</span>
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-              <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6" />
-              <polyline points="15 3 21 3 21 9" />
-              <line x1="10" y1="14" x2="21" y2="3" />
-            </svg>
-          </a>
+      </article>
+<article class="work-row">
+        <div class="work-meta"><span><span class="en">Observia Group, France</span><span class="fr" lang="fr">Observia Group, France</span></span><span><span class="en">2023 – 2024</span><span class="fr" lang="fr">2023 – 2024</span></span></div>
+        <div class="work-body">
+          <h3>Novartis PRO, NOA</h3>
+          <p class="en">E-health platforms that help patients follow their treatment, built for pharmaceutical companies and held to healthcare security requirements.</p><p class="fr" lang="fr">Des plateformes e-santé qui aident les patients à suivre leur traitement, conçues pour des laboratoires pharmaceutiques et soumises aux exigences de sécurité du secteur.</p>
+          <dl class="work-facts"><div><dt><span class="en">My part</span><span class="fr" lang="fr">Mon rôle</span></dt><dd><span class="en">Full-stack development, responsive interfaces, back-end optimisation</span><span class="fr" lang="fr">Développement full-stack, interfaces responsives, optimisation du back-end</span></dd></div></dl>
+          <div class="work-foot"><ul class="tags"><li>Laravel</li><li>Vue.js</li><li>Tailwind</li><li>Docker</li></ul><a class="work-link" href="https://observia-group.com/" target="_blank" rel="noopener">observia-group.com <span aria-hidden="true">↗</span></a></div>
         </div>
-
-        <div class="project-card glass-card reveal">
-          <div class="project-icon">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
-              <path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2" />
-              <circle cx="9" cy="7" r="4" />
-              <path d="M23 21v-2a4 4 0 0 0-3-3.87M16 3.13a4 4 0 0 1 0 7.75" />
-            </svg>
-          </div>
-          <h3>TALKAG.COM</h3>
-          <p data-en="Full social network platform built and led at ITVOG. One of 32+ platforms delivered during the ITVOG era."
-            data-fr="Réseau social complet conçu et dirigé chez ITVOG. L'un des 32+ projets livrés pendant la période ITVOG.">
-            Full social network platform built and led at ITVOG. One of 32+ platforms delivered during the ITVOG era.
-          </p>
-          <div class="project-tags"><span>Laravel</span><span>Vue.js</span><span>Slim</span><span>MySQL</span></div>
-        </div>
-
-        <div class="project-card glass-card reveal">
-          <div class="project-icon">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
-              <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z" />
-              <polyline points="22,6 12,13 2,6" />
-            </svg>
-          </div>
+      </article>
+<article class="work-row">
+        <div class="work-meta"><span><span class="en">Latactik Agency, Québec</span><span class="fr" lang="fr">Latactik Agency, Québec</span></span><span><span class="en">Since 2024</span><span class="fr" lang="fr">Depuis 2024</span></span></div>
+        <div class="work-body">
           <h3>Kampwise</h3>
-          <p data-en="Camping site management platform for Quebec. Comprehensive SaaS solution for campground operators with booking and operations management."
-            data-fr="Plateforme de gestion de terrains de camping au Québec. Solution SaaS complète pour les opérateurs de campings.">
-            Camping site management platform for Quebec. Comprehensive SaaS solution for campground operators with
-            booking and operations management.</p>
-          <div class="project-tags"><span>Laravel</span><span>Vue.js</span><span>MySQL</span></div>
+          <p class="en">A SaaS product for campground operators in Québec: bookings and day-to-day site operations.</p><p class="fr" lang="fr">Un produit SaaS pour les exploitants de campings au Québec : réservations et gestion quotidienne des terrains.</p>
+          <dl class="work-facts"><div><dt><span class="en">My part</span><span class="fr" lang="fr">Mon rôle</span></dt><dd><span class="en">Feature development</span><span class="fr" lang="fr">Développement de fonctionnalités</span></dd></div></dl>
+          <div class="work-foot"><ul class="tags"><li>Laravel</li><li>Vue.js</li><li>MySQL</li></ul></div>
         </div>
-
-        <div class="project-card glass-card reveal">
-          <div class="project-icon">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
-              <circle cx="9" cy="21" r="1" />
-              <circle cx="20" cy="21" r="1" />
-              <path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6" />
-            </svg>
-          </div>
-          <h3 data-en="ARM Mauritius — Digital Ecosystem" data-fr="ARM Mauritius — Écosystème Digital">ARM Mauritius —
-            Digital Ecosystem</h3>
-          <p data-en="Built 12+ corporate and e-commerce websites with SEO optimization, marketing automation, and VPS infrastructure management."
-            data-fr="Création de 12+ sites corporate et e-commerce avec optimisation SEO, automation marketing et administration VPS.">
-            Built 12+ corporate and e-commerce websites with SEO optimization, marketing automation, and VPS
-            infrastructure management.</p>
-          <div class="project-tags"><span>WordPress</span><span>PHP</span><span>Vue.js</span><span>Twilio</span></div>
+      </article>
+<article class="work-row">
+        <div class="work-meta"><span><span class="en">ITVOG, Togo</span><span class="fr" lang="fr">ITVOG, Togo</span></span><span><span class="en">2019 – 2024</span><span class="fr" lang="fr">2019 – 2024</span></span></div>
+        <div class="work-body">
+          <h3>TALKAG.COM</h3>
+          <p class="en">A complete social network, designed and built by the team I led. One of more than thirty platforms we delivered at ITVOG.</p><p class="fr" lang="fr">Un réseau social complet, conçu et développé par l'équipe que je dirigeais. L'une des plus de trente plateformes livrées chez ITVOG.</p>
+          <dl class="work-facts"><div><dt><span class="en">My part</span><span class="fr" lang="fr">Mon rôle</span></dt><dd><span class="en">Technical lead, architecture</span><span class="fr" lang="fr">Direction technique, architecture</span></dd></div></dl>
+          <div class="work-foot"><ul class="tags"><li>Laravel</li><li>Slim</li><li>Vue.js</li><li>MySQL</li></ul></div>
         </div>
+      </article>
+<article class="work-row">
+        <div class="work-meta"><span><span class="en">ARM, Mauritius</span><span class="fr" lang="fr">ARM, Maurice</span></span><span><span class="en">2019 – 2020</span><span class="fr" lang="fr">2019 – 2020</span></span></div>
+        <div class="work-body">
+          <h3>ARM Mauritius</h3>
+          <p class="en">More than twelve corporate and e-commerce sites built and maintained, with SEO, ad campaigns and the VPS servers behind them.</p><p class="fr" lang="fr">Plus de douze sites d'entreprise et boutiques en ligne créés et maintenus, avec le référencement, les campagnes publicitaires et les serveurs VPS qui les hébergent.</p>
+          <dl class="work-facts"><div><dt><span class="en">My part</span><span class="fr" lang="fr">Mon rôle</span></dt><dd><span class="en">Development, SEO, server administration</span><span class="fr" lang="fr">Développement, référencement, administration serveur</span></dd></div></dl>
+          <div class="work-foot"><ul class="tags"><li>WordPress</li><li>WooCommerce</li><li>PHP</li><li>Twilio</li></ul></div>
+        </div>
+      </article>
+  </div>
+</section>
 
+<section class="block wrap" id="experience">
+  <h2 class="label"><span class="en">Experience</span><span class="fr" lang="fr">Parcours</span></h2>
+  <ol class="jobs">
+<li class="job">
+        <div class="job-dates"><span class="en">Jul 2024 – today</span><span class="fr" lang="fr">Juil. 2024 – aujourd'hui</span></div>
+        <div class="job-body">
+          <h3><span class="en">Senior Full-Stack Developer</span><span class="fr" lang="fr">Développeur full-stack senior</span></h3>
+          <p class="job-org"><span class="en">Latactik Agency · Canada, remote</span><span class="fr" lang="fr">Latactik Agency · Canada, à distance</span></p>
+          <ul class="en"><li>Design and build the ElixioConnect modules deployed across several enterprise platforms.</li><li>Own the back-end integrations: QuickBooks, Nuvei, OneSpan, and National Bank of Canada DPA/PPA files over SFTP.</li><li>Lead the development of Again, a charity auction marketplace: Laravel API, Nuxt portal, Filament back office.</li><li>Contribute to GoVPT (municipal tax sales) and Kampwise (campground management).</li></ul><ul class="fr" lang="fr"><li>Conception et développement des modules ElixioConnect déployés sur plusieurs plateformes d'entreprise.</li><li>Responsable des intégrations back-end : QuickBooks, Nuvei, OneSpan et fichiers DPA/PPA de la Banque Nationale du Canada par SFTP.</li><li>Développement principal d'Again, place de marché d'encans caritatifs : API Laravel, portail Nuxt, back-office Filament.</li><li>Contribution à GoVPT (ventes pour taxes municipales) et à Kampwise (gestion de campings).</li></ul>
+        </div>
+      </li>
+<li class="job">
+        <div class="job-dates"><span class="en">Nov 2023 – Aug 2024</span><span class="fr" lang="fr">Nov. 2023 – août 2024</span></div>
+        <div class="job-body">
+          <h3><span class="en">Full-Stack Developer</span><span class="fr" lang="fr">Développeur full-stack</span></h3>
+          <p class="job-org"><span class="en">Observia Group · France, remote</span><span class="fr" lang="fr">Observia Group · France, à distance</span></p>
+          <ul class="en"><li>Built e-health platforms for patient engagement and treatment adherence (Novartis PRO, NOA).</li><li>Delivered responsive interfaces and tuned back-end performance for healthcare-grade applications.</li></ul><ul class="fr" lang="fr"><li>Développement de plateformes e-santé d'engagement des patients et d'observance (Novartis PRO, NOA).</li><li>Interfaces responsives et optimisation du back-end pour des applications soumises aux exigences du secteur de la santé.</li></ul>
+        </div>
+      </li>
+<li class="job">
+        <div class="job-dates"><span class="en">Aug 2019 – Jul 2024</span><span class="fr" lang="fr">Août 2019 – juil. 2024</span></div>
+        <div class="job-body">
+          <h3><span class="en">Lead Full-Stack Developer</span><span class="fr" lang="fr">Lead développeur full-stack</span></h3>
+          <p class="job-org"><span class="en">ITVOG · Lomé, Togo</span><span class="fr" lang="fr">ITVOG · Lomé, Togo</span></p>
+          <ul class="en"><li>Led an Agile team of seven developers and set its architecture and code-quality standards.</li><li>Delivered more than thirty web platforms and SaaS systems, including the TALKAG.COM social network and several marketplaces.</li><li>Ran the Linux production servers and the deployment pipelines.</li></ul><ul class="fr" lang="fr"><li>Direction d'une équipe Agile de sept développeurs, définition des standards d'architecture et de qualité du code.</li><li>Livraison de plus de trente plateformes web et systèmes SaaS, dont le réseau social TALKAG.COM et plusieurs places de marché.</li><li>Exploitation des serveurs Linux de production et des pipelines de déploiement.</li></ul>
+        </div>
+      </li>
+<li class="job">
+        <div class="job-dates"><span class="en">Nov 2019 – Sep 2020</span><span class="fr" lang="fr">Nov. 2019 – sept. 2020</span></div>
+        <div class="job-body">
+          <h3><span class="en">Full-Stack Developer, part-time</span><span class="fr" lang="fr">Développeur full-stack, temps partiel</span></h3>
+          <p class="job-org"><span class="en">ARM · Mauritius, remote</span><span class="fr" lang="fr">ARM · Maurice, à distance</span></p>
+          <ul class="en"><li>Built and maintained more than twelve WordPress and WooCommerce sites.</li><li>Handled SEO, Google Ads and Facebook Ads campaigns, and VPS administration.</li></ul><ul class="fr" lang="fr"><li>Création et maintenance de plus de douze sites WordPress et WooCommerce.</li><li>Référencement, campagnes Google Ads et Facebook Ads, administration des serveurs VPS.</li></ul>
+        </div>
+      </li>
+<li class="job">
+        <div class="job-dates"><span class="en">Mar 2016 – Mar 2019</span><span class="fr" lang="fr">Mars 2016 – mars 2019</span></div>
+        <div class="job-body">
+          <h3><span class="en">Creative Lead and Web Developer</span><span class="fr" lang="fr">Responsable création et développeur web</span></h3>
+          <p class="job-org"><span class="en">Unicom Africa · Lomé, Togo</span><span class="fr" lang="fr">Unicom Africa · Lomé, Togo</span></p>
+          <ul class="en"><li>Supervised a production team of three developers and two graphic designers.</li><li>Delivered more than eleven web platforms and large communication projects.</li></ul><ul class="fr" lang="fr"><li>Supervision d'une équipe de production de trois développeurs et deux graphistes.</li><li>Livraison de plus de onze plateformes web et de projets de communication d'envergure.</li></ul>
+        </div>
+      </li>
+<li class="job">
+        <div class="job-dates"><span class="en">Apr 2014 – Feb 2016</span><span class="fr" lang="fr">Avr. 2014 – févr. 2016</span></div>
+        <div class="job-body">
+          <h3><span class="en">Application Developer</span><span class="fr" lang="fr">Développeur d'applications</span></h3>
+          <p class="job-org"><span class="en">Togo Assistance · Lomé, Togo</span><span class="fr" lang="fr">Togo Assistance · Lomé, Togo</span></p>
+          <ul class="en"><li>Built the company's internal management system, from requirements to deployment, which made day-to-day operations far faster.</li></ul><ul class="fr" lang="fr"><li>Développement du système de gestion interne de l'entreprise, du recueil des besoins au déploiement, avec un net gain de temps sur les opérations courantes.</li></ul>
+        </div>
+      </li>
+  </ol>
+</section>
+
+<section class="block wrap" id="stack">
+  <h2 class="label"><span class="en">Stack</span><span class="fr" lang="fr">Compétences</span></h2>
+  <div>
+    <div class="stack-grid"><div class="stack-group"><h3><span class="en">Back end</span><span class="fr" lang="fr">Back end</span></h3><ul><li><span>Laravel, PHP</span><em><span class="en">8 years</span><span class="fr" lang="fr">8 ans</span></em></li><li><span>Filament, Slim</span></li><li><span>REST APIs, Swagger</span></li><li><span>MySQL, MariaDB</span></li><li><span>Python</span></li></ul></div><div class="stack-group"><h3><span class="en">Front end</span><span class="fr" lang="fr">Front end</span></h3><ul><li><span>Vue.js, Nuxt</span><em><span class="en">8 years</span><span class="fr" lang="fr">8 ans</span></em></li><li><span>JavaScript, TypeScript</span></li><li><span>Tailwind, Bootstrap</span></li><li><span>HTML, CSS</span></li></ul></div><div class="stack-group"><h3><span class="en">Mobile and CMS</span><span class="fr" lang="fr">Mobile et CMS</span></h3><ul><li><span>Flutter, Dart</span><em><span class="en">5 years</span><span class="fr" lang="fr">5 ans</span></em></li><li><span>WordPress</span></li><li><span>WooCommerce</span></li></ul></div><div class="stack-group"><h3><span class="en">Infrastructure</span><span class="fr" lang="fr">Infrastructure</span></h3><ul><li><span>Docker</span></li><li><span>Linux servers, VPS</span></li><li><span>SFTP, CI pipelines</span></li></ul></div></div>
+    <div class="edu">
+      <div>
+        <h3><span class="en">Education</span><span class="fr" lang="fr">Formation</span></h3>
+        <ul>
+          <li><strong><span class="en">Bachelor's degree, Software Engineering</span><span class="fr" lang="fr">Licence professionnelle en génie logiciel</span></strong><span>DEFITECH, Lomé · 2013 – 2014</span></li>
+          <li><strong><span class="en">Higher National Diploma, Application Development</span><span class="fr" lang="fr">BTS développeur d'applications</span></strong><span>DEFITECH, Lomé</span></li>
+        </ul>
+      </div>
+      <div>
+        <h3><span class="en">Languages</span><span class="fr" lang="fr">Langues</span></h3>
+        <ul>
+          <li><strong><span class="en">French</span><span class="fr" lang="fr">Français</span></strong><span><span class="en">native</span><span class="fr" lang="fr">langue maternelle</span></span></li>
+          <li><strong><span class="en">English</span><span class="fr" lang="fr">Anglais</span></strong><span><span class="en">professional</span><span class="fr" lang="fr">professionnel</span></span></li>
+        </ul>
+      </div>
+      <div>
+        <h3>CV</h3>
+        <ul class="cv-links">
+          <li><a href="assets/cv/cv-awaki-tchalim-fr-2026.pdf" download>Version française (PDF)</a></li>
+          <li><a href="assets/cv/cv-awaki-tchalim-en-2026.pdf" download>English version (PDF)</a></li>
+        </ul>
       </div>
     </div>
-  </section>
+  </div>
+</section>
+</main>
 
-  <!-- ===== EDUCATION ===== -->
-  <section id="education" class="section">
-    <div class="container">
-      <div class="section-header">
-        <span class="section-tag" data-en="Academic Background" data-fr="Parcours académique">Academic Background</span>
-        <h2 data-en="Education" data-fr="Formation">Education</h2>
-      </div>
-      <div class="edu-grid">
-        <div class="edu-card glass-card reveal">
-          <div class="edu-icon">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
-              <path d="M22 10v6M2 10l10-5 10 5-10 5z" />
-              <path d="M6 12v5c3 3 9 3 12 0v-5" />
-            </svg>
-          </div>
-          <div class="edu-content">
-            <h3 data-en="Bachelor's Degree — Software Engineering" data-fr="Licence Professionnelle — Génie Logiciel">
-              Bachelor's Degree — Software Engineering</h3>
-            <p class="edu-school">DEFITECH University — Lomé, Togo</p>
-            <p class="edu-year">2013 — 2014</p>
-          </div>
-        </div>
-        <div class="edu-card glass-card reveal">
-          <div class="edu-icon">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
-              <path d="M22 10v6M2 10l10-5 10 5-10 5z" />
-              <path d="M6 12v5c3 3 9 3 12 0v-5" />
-            </svg>
-          </div>
-          <div class="edu-content">
-            <h3 data-en="Higher National Diploma — Application Development" data-fr="BTS — Développeur d'Applications">
-              Higher National Diploma — Application Development</h3>
-            <p class="edu-school">DEFITECH University — Lomé, Togo</p>
-          </div>
-        </div>
-      </div>
+<section class="contact" id="contact">
+  <div class="wrap contact-inner">
+    <div class="contact-text">
+      <h2><span class="en">A project, a mission or a role to fill?</span><span class="fr" lang="fr">Un projet, une mission ou un poste à pourvoir ?</span></h2>
+      <p class="en">Tell me what you need in a few lines. I will come back with precise questions or a proposal.</p><p class="fr" lang="fr">Décrivez votre besoin en quelques lignes. Je reviens vers vous avec des questions précises ou une proposition.</p>
+      <ul class="contact-list">
+        <li><span>Email</span><a href="mailto:awaki@tchalim.dev">awaki@tchalim.dev</a></li>
+        <li><span><span class="en">Phone</span><span class="fr" lang="fr">Téléphone</span></span><a href="tel:+22891412505">+228 91 41 25 05</a></li>
+        <li><span>LinkedIn</span><a href="https://www.linkedin.com/in/awaki-tchalim/" target="_blank" rel="noopener">linkedin.com/in/awaki-tchalim</a></li>
+      </ul>
     </div>
-  </section>
-
-  <!-- ===== DOWNLOAD CV ===== -->
-  <section id="cv-download" class="section section-alt">
-    <div class="container">
-      <div class="section-header">
-        <span class="section-tag" data-en="Get My Resume" data-fr="Mon CV">Get My Resume</span>
-        <h2 data-en="Download CV" data-fr="Télécharger mon CV">Download CV</h2>
-      </div>
-      <div class="cv-download-grid">
-        <a href="assets/cv/cv-awaki-tchalim-en-2026.pdf" download class="cv-card glass-card reveal">
-          <div class="cv-card-icon">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"
-              stroke-linejoin="round">
-              <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z" />
-              <polyline points="14 2 14 8 20 8" />
-              <line x1="16" y1="13" x2="8" y2="13" />
-              <line x1="16" y1="17" x2="8" y2="17" />
-              <polyline points="10 9 9 9 8 9" />
-            </svg>
-          </div>
-          <div class="cv-card-content">
-            <h3>English Version</h3>
-            <p>Full-Stack Software Engineer — 2026</p>
-          </div>
-          <div class="cv-card-action">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
-              stroke-linejoin="round">
-              <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4" />
-              <polyline points="7 10 12 15 17 10" />
-              <line x1="12" y1="15" x2="12" y2="3" />
-            </svg>
-            <span>PDF</span>
-          </div>
-        </a>
-        <a href="assets/cv/cv-awaki-tchalim-fr-2026.pdf" download class="cv-card glass-card reveal">
-          <div class="cv-card-icon">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"
-              stroke-linejoin="round">
-              <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z" />
-              <polyline points="14 2 14 8 20 8" />
-              <line x1="16" y1="13" x2="8" y2="13" />
-              <line x1="16" y1="17" x2="8" y2="17" />
-              <polyline points="10 9 9 9 8 9" />
-            </svg>
-          </div>
-          <div class="cv-card-content">
-            <h3>Version Française</h3>
-            <p>Ingénieur Full-Stack Senior — 2026</p>
-          </div>
-          <div class="cv-card-action">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
-              stroke-linejoin="round">
-              <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4" />
-              <polyline points="7 10 12 15 17 10" />
-              <line x1="12" y1="15" x2="12" y2="3" />
-            </svg>
-            <span>PDF</span>
-          </div>
-        </a>
-      </div>
-    </div>
-  </section>
-
-  <!-- ===== CONTACT ===== -->
-  <section id="contact" class="section section-alt">
-    <div class="container">
-      <div class="section-header">
-        <span class="section-tag" data-en="Let's Work Together" data-fr="Travaillons ensemble">Let's Work
-          Together</span>
-        <h2 data-en="Get in Touch" data-fr="Me contacter">Get in Touch</h2>
-      </div>
-      <div class="contact-grid">
-        <div class="contact-info">
-          <p class="contact-intro"
-            data-en="Available for remote international opportunities and open to relocation with visa sponsorship."
-            data-fr="Disponible pour des opportunités internationales en remote et ouvert à la relocation avec sponsor visa.">
-            Available for remote international opportunities and open to relocation with visa sponsorship.
-          </p>
-          <div class="contact-links">
-            <a href="mailto:awaki@tchalim.dev" class="contact-link glass-card">
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
-                <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z" />
-                <polyline points="22,6 12,13 2,6" />
-              </svg>
-              <div>
-                <span class="contact-link-label">Email</span>
-                <span class="contact-link-val">awaki@tchalim.dev</span>
-              </div>
-            </a>
-            <a href="tel:+22891412505" class="contact-link glass-card">
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
-                <path
-                  d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.69 13.4 19.79 19.79 0 0 1 1.6 4.81 2 2 0 0 1 3.6 2.6h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.69 2.81a2 2 0 0 1-.45 2.11L7.91 10.1a16 16 0 0 0 6 6l.91-.91a2 2 0 0 1 2.11-.45c.91.33 1.85.56 2.81.69A2 2 0 0 1 22 16.92z" />
-              </svg>
-              <div>
-                <span class="contact-link-label">Phone</span>
-                <span class="contact-link-val">+228 91 41 25 05</span>
-              </div>
-            </a>
-            <a href="https://www.linkedin.com/in/awaki-tchalim/" target="_blank" rel="noopener"
-              class="contact-link glass-card">
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
-                <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z" />
-                <rect x="2" y="9" width="4" height="12" />
-                <circle cx="4" cy="4" r="2" />
-              </svg>
-              <div>
-                <span class="contact-link-label">LinkedIn</span>
-                <span class="contact-link-val">awaki-tchalim</span>
-              </div>
-            </a>
-          </div>
-        </div>
-
-        <form class="contact-form glass-card" id="contactForm" novalidate>
-          <div class="form-group">
-            <label for="cf-name" data-en="Your Name" data-fr="Votre nom">Your Name</label>
-            <input type="text" id="cf-name" name="name" required autocomplete="name" data-placeholder-en="John Doe"
-              data-placeholder-fr="Jean Dupont" placeholder="John Doe" />
-          </div>
-          <div class="form-group">
-            <label for="cf-email" data-en="Email Address" data-fr="Adresse email">Email Address</label>
-            <input type="email" id="cf-email" name="email" required autocomplete="email"
-              placeholder="hello@example.com" />
-          </div>
-          <div class="form-group">
-            <label for="cf-subject" data-en="Subject" data-fr="Objet">Subject</label>
-            <input type="text" id="cf-subject" name="subject" data-placeholder-en="Project opportunity"
-              data-placeholder-fr="Opportunité de projet" placeholder="Project opportunity" />
-          </div>
-          <div class="form-group">
-            <label for="cf-message" data-en="Message" data-fr="Message">Message</label>
-            <textarea id="cf-message" name="message" rows="4" required
-              data-placeholder-en="Tell me about your project..." data-placeholder-fr="Parlez-moi de votre projet...">
-          </textarea>
-          </div>
-          <button type="submit" class="btn-primary w-full" id="formSubmitBtn">
-            <span data-en="Send Message" data-fr="Envoyer">Send Message</span>
-            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-              <line x1="22" y1="2" x2="11" y2="13" />
-              <polygon points="22 2 15 22 11 13 2 9 22 2" />
-            </svg>
-          </button>
-          <div id="formMsg" class="form-msg" style="display:none"></div>
-        </form>
-      </div>
-    </div>
-  </section>
-
-  <!-- ===== FOOTER ===== -->
-  <footer id="footer">
-    <div class="container">
-      <div class="footer-inner">
-        <div class="footer-logo">
-          <span class="logo-at">AT</span>
-          <span>Awaki Tchalim</span>
-        </div>
-        <p class="footer-copy" data-en="Built with passion — All rights reserved &copy; 2025 Awaki Tchalim"
-          data-fr="Conçu avec passion — Tous droits réservés &copy; 2025 Awaki Tchalim">
-          Built with passion — All rights reserved &copy; 2025 Awaki Tchalim
-        </p>
-        <div class="footer-social">
-          <a href="https://www.linkedin.com/in/awaki-tchalim/" target="_blank" rel="noopener" aria-label="LinkedIn">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
-              <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z" />
-              <rect x="2" y="9" width="4" height="12" />
-              <circle cx="4" cy="4" r="2" />
-            </svg>
-          </a>
-          <a href="mailto:awaki@tchalim.dev" aria-label="Email">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
-              <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z" />
-              <polyline points="22,6 12,13 2,6" />
-            </svg>
-          </a>
-        </div>
-      </div>
-    </div>
+    <form class="form" id="contact-form" novalidate>
+      <div class="field"><label for="f-name"><span class="en">Your name</span><span class="fr" lang="fr">Votre nom</span></label><input id="f-name" name="name" type="text" autocomplete="name" required></div>
+      <div class="field"><label for="f-email"><span class="en">Your email</span><span class="fr" lang="fr">Votre e-mail</span></label><input id="f-email" name="email" type="email" autocomplete="email" required></div>
+      <div class="field"><label for="f-subject"><span class="en">Subject</span><span class="fr" lang="fr">Objet</span></label><input id="f-subject" name="subject" type="text"></div>
+      <div class="field"><label for="f-message">Message</label><textarea id="f-message" name="message" rows="5" required></textarea></div>
+      <button class="btn btn-light" type="submit" id="f-submit"><span class="en">Send the message</span><span class="fr" lang="fr">Envoyer le message</span></button>
+      <p class="form-msg" id="form-msg" role="status" aria-live="polite"></p>
+      <p class="form-note"><span class="en">Protected by reCAPTCHA. Google <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Privacy Policy</a> and <a href="https://policies.google.com/terms" target="_blank" rel="noopener">Terms</a> apply.</span><span class="fr" lang="fr">Protégé par reCAPTCHA. Les <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">règles de confidentialité</a> et <a href="https://policies.google.com/terms" target="_blank" rel="noopener">conditions</a> de Google s'appliquent.</span></p>
+    </form>
+  </div>
+  <footer class="wrap foot">
+    <span>© 2026 Awaki Tchalim</span>
+    <span>Lomé, Togo</span>
+    <a href="#top"><span class="en">Back to top</span><span class="fr" lang="fr">Haut de page</span> <span aria-hidden="true">↑</span></a>
   </footer>
+</section>
 
-  <script src="app.js"></script>
+<script src="app.js?v=20261208" defer></script>
 </body>
-
 </html>
