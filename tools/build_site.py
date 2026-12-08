@@ -34,6 +34,11 @@ WHAT = [
 ]
 
 WORK = [
+    dict(name="Again", where=("Latactik Agency, Québec", "Latactik Agency, Québec"), years=("Since 2026", "Depuis 2026"),
+         en="A Québec auction marketplace for second-hand items where each sale benefits a partner charity foundation. Live bidding, Stripe payments, shipping labels, a French and English public portal and a full back office.",
+         fr="Une place de marché d'encans au Québec pour les objets de seconde main, où chaque vente profite à une fondation partenaire. Enchères en temps réel, paiements Stripe, étiquettes d'expédition, portail public en français et en anglais, back-office complet.",
+         role=("Lead developer: REST API, public portal, back office, Docker environment", "Développeur principal : API REST, portail public, back-office, environnement Docker"),
+         stack=["Laravel", "Nuxt", "Filament", "Stripe", "Docker"], url="https://again.auction/", host="again.auction"),
     dict(name="ElixioConnect", where=("Latactik Agency, Canada", "Latactik Agency, Canada"), years=("Since 2024", "Depuis 2024"),
          en="A family of SaaS modules shared by several enterprise platforms: QuickBooks sync, Nuvei payments, OneSpan e-signatures, National Bank DPA/PPA banking workflows, an electronic wallet and delivery integrations.",
          fr="Une famille de modules SaaS partagés par plusieurs plateformes d'entreprise : synchronisation QuickBooks, paiements Nuvei, signatures OneSpan, flux bancaires DPA/PPA de la Banque Nationale, portefeuille électronique et intégrations de livraison.",
@@ -71,9 +76,11 @@ JOBS = [
          org=("Latactik Agency · Canada, remote", "Latactik Agency · Canada, à distance"),
          en=["Design and build the ElixioConnect modules deployed across several enterprise platforms.",
              "Own the back-end integrations: QuickBooks, Nuvei, OneSpan, and National Bank of Canada DPA/PPA files over SFTP.",
+             "Lead the development of Again, a charity auction marketplace: Laravel API, Nuxt portal, Filament back office.",
              "Contribute to GoVPT (municipal tax sales) and Kampwise (campground management)."],
          fr=["Conception et développement des modules ElixioConnect déployés sur plusieurs plateformes d'entreprise.",
              "Responsable des intégrations back-end : QuickBooks, Nuvei, OneSpan et fichiers DPA/PPA de la Banque Nationale du Canada par SFTP.",
+             "Développement principal d'Again, place de marché d'encans caritatifs : API Laravel, portail Nuxt, back-office Filament.",
              "Contribution à GoVPT (ventes pour taxes municipales) et à Kampwise (gestion de campings)."]),
     dict(dates=("Nov 2023 – Aug 2024", "Nov. 2023 – août 2024"), role=("Full-Stack Developer", "Développeur full-stack"),
          org=("Observia Group · France, remote", "Observia Group · France, à distance"),
@@ -108,8 +115,8 @@ JOBS = [
 ]
 
 STACK = [
-    (("Back end", "Back end"), [("Laravel, PHP", ("8 years", "8 ans")), ("Slim Framework", None), ("REST APIs, Swagger", None), ("MySQL, MariaDB", None), ("Python", None)]),
-    (("Front end", "Front end"), [("Vue.js", ("8 years", "8 ans")), ("JavaScript ES6+", None), ("Tailwind, Bootstrap", None), ("HTML, CSS", None)]),
+    (("Back end", "Back end"), [("Laravel, PHP", ("8 years", "8 ans")), ("Filament, Slim", None), ("REST APIs, Swagger", None), ("MySQL, MariaDB", None), ("Python", None)]),
+    (("Front end", "Front end"), [("Vue.js, Nuxt", ("8 years", "8 ans")), ("JavaScript, TypeScript", None), ("Tailwind, Bootstrap", None), ("HTML, CSS", None)]),
     (("Mobile and CMS", "Mobile et CMS"), [("Flutter, Dart", ("5 years", "5 ans")), ("WordPress", None), ("WooCommerce", None)]),
     (("Infrastructure", "Infrastructure"), [("Docker", None), ("Linux servers, VPS", None), ("SFTP, CI pipelines", None)]),
 ]
