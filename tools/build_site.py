@@ -244,8 +244,8 @@ PAGE = f'''<!DOCTYPE html>
        "Je m'appelle Awaki Tchalim. Depuis 2014, je conçois, développe et exploite des plateformes web en Laravel et Vue.js, le plus souvent à distance pour des équipes au Canada, en France et à Maurice. Je prends un produit du modèle de données jusqu'au serveur de production, et je reste pour le maintenir.", "p").replace('<p class="en">', '<p class="en lead">').replace('<p class="fr"', '<p class="fr lead"')}
     <div class="actions">
       <a class="btn btn-solid" href="#contact">{t("Write to me", "M'écrire")}</a>
-      <a class="btn en" href="assets/cv/cv-awaki-tchalim-en-2026.pdf" download>Download my CV (PDF)</a>
-      <a class="btn fr" lang="fr" href="assets/cv/cv-awaki-tchalim-fr-2026.pdf" download>Télécharger mon CV (PDF)</a>
+      <a class="btn en" href="assets/cv/cv-awaki-tchalim-en-2026.pdf?v=20261208" download>Download my CV (PDF)</a>
+      <a class="btn fr" lang="fr" href="assets/cv/cv-awaki-tchalim-fr-2026.pdf?v=20261208" download>Télécharger mon CV (PDF)</a>
     </div>
     <p class="avail"><span class="dot" aria-hidden="true"></span>{t("Open to freelance missions and remote roles.", "Disponible pour des missions freelance et des postes à distance.")}</p>
   </div>
@@ -304,8 +304,8 @@ PAGE = f'''<!DOCTYPE html>
       <div>
         <h3>CV</h3>
         <ul class="cv-links">
-          <li><a href="assets/cv/cv-awaki-tchalim-fr-2026.pdf" download>Version française (PDF)</a></li>
-          <li><a href="assets/cv/cv-awaki-tchalim-en-2026.pdf" download>English version (PDF)</a></li>
+          <li><a href="assets/cv/cv-awaki-tchalim-fr-2026.pdf?v=20261208" download>Version française (PDF)</a></li>
+          <li><a href="assets/cv/cv-awaki-tchalim-en-2026.pdf?v=20261208" download>English version (PDF)</a></li>
         </ul>
       </div>
     </div>
