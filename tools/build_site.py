@@ -343,7 +343,7 @@ PAGE = f'''<!DOCTYPE html>
   </footer>
 </section>
 
-<script src="app.js?v=20261208" defer></script>
+<script src="app.js?v=20261208b" defer></script>
 </body>
 </html>
 '''

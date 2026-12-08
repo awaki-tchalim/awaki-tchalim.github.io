@@ -2,7 +2,7 @@
   'use strict';
 
   var root = document.documentElement;
-  var RECAPTCHA_KEY = '6LexYpksAAAAAHWYz41fg60p20yzY6bqvK6AxEjF';
+  var RECAPTCHA_KEY = '6LdAcUIuAAAAAOK2lrZJtkwKOZHRw4fI9PDs9EbF';
   var CONTACT_URL = 'https://awaki.tchalim.dev/contact.php';
 
   /* ---------- Langue ---------- */
