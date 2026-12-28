@@ -290,7 +290,7 @@ PAGE = f'''<!DOCTYPE html>
       <div>
         <h3>{t("Education", "Formation")}</h3>
         <ul>
-          <li><strong>{t("Bachelor's degree, Software Engineering", "Licence professionnelle en génie logiciel")}</strong><span>DEFITECH, Lomé · 2013 – 2014</span></li>
+          <li><strong>{t("Bachelor's degree, Software Engineering", "Licence professionnelle en génie logiciel")}</strong><span>DEFITECH, Lomé · 2011 – 2014</span></li>
           <li><strong>{t("Higher National Diploma, Application Development", "BTS développeur d'applications")}</strong><span>DEFITECH, Lomé</span></li>
         </ul>
       </div>
